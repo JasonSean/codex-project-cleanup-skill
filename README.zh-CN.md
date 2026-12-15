@@ -1,4 +1,4 @@
-# 项目安全清理助手 · Project Cleanup
+# Codex项目安全清理助手 · Codex Project Cleanup Skill
 
 [English](README.md) · 简体中文
 
@@ -33,7 +33,7 @@
 在 Codex 中发送以下内容。内置安装工具通常写入 `$CODEX_HOME/skills`，默认路径为 `~/.codex/skills`。
 
 ```text
-请用 $skill-installer 从 JasonSean/project-cleanup 的 v1.0.0 标签安装 skills/project-cleanup，已有同名 Skill 时停止。
+请用 $skill-installer 从 JasonSean/codex-project-cleanup-skill 的 v1.0.0 标签安装 skills/project-cleanup，已有同名 Skill 时停止。
 ```
 
 ### Git 克隆或下载 ZIP
@@ -41,11 +41,11 @@
 克隆到新目录，进入其中的 `skills` 目录。
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/JasonSean/project-cleanup.git
-cd project-cleanup/skills
+git clone --branch v1.0.0 --depth 1 https://github.com/JasonSean/codex-project-cleanup-skill.git
+cd codex-project-cleanup-skill/skills
 ```
 
-也可从 [Release 页面](https://github.com/JasonSean/project-cleanup/releases/tag/v1.0.0) 下载 **project-cleanup-v1.0.0.zip**，解压到新的空目录，在那里打开终端。如果下载的是 GitHub 自动生成的源码压缩包，请进入解压后的 `skills` 目录。确认当前目录下有 `project-cleanup/SKILL.md`。
+也可从 [Release 页面](https://github.com/JasonSean/codex-project-cleanup-skill/releases/tag/v1.0.0) 下载 **project-cleanup-v1.0.0.zip**，解压到新的空目录，在那里打开终端。如果下载的是 GitHub 自动生成的源码压缩包，请进入解压后的 `skills` 目录。确认当前目录下有 `project-cleanup/SKILL.md`。
 
 下方命令用于用户级全局安装。如只在一个项目使用，请将第一行的 `skill_base` 改为目标仓库根目录下 `.agents/skills` 的绝对路径。只有成功新建目标目录后才会复制。
 

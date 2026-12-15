@@ -1,4 +1,4 @@
-# Project Cleanup
+# Codex Project Cleanup Skill
 
 English · [简体中文](README.zh-CN.md)
 
@@ -35,7 +35,7 @@ Choose **one** installation method. Check for an existing `project-cleanup` in t
 Send this prompt to Codex. The bundled installer normally uses `$CODEX_HOME/skills` (default `~/.codex/skills`).
 
 ```text
-Use $skill-installer to install skills/project-cleanup from JasonSean/project-cleanup at ref v1.0.0. Stop if project-cleanup already exists.
+Use $skill-installer to install skills/project-cleanup from JasonSean/codex-project-cleanup-skill at ref v1.0.0. Stop if project-cleanup already exists.
 ```
 
 ### Git clone or release ZIP
@@ -43,11 +43,11 @@ Use $skill-installer to install skills/project-cleanup from JasonSean/project-cl
 Clone into a new directory and enter it.
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/JasonSean/project-cleanup.git
-cd project-cleanup/skills
+git clone --branch v1.0.0 --depth 1 https://github.com/JasonSean/codex-project-cleanup-skill.git
+cd codex-project-cleanup-skill/skills
 ```
 
-Alternatively, download **project-cleanup-v1.0.0.zip** from [Releases](https://github.com/JasonSean/project-cleanup/releases/tag/v1.0.0), extract into a new empty directory and open a terminal there. For GitHub’s automatic source archive, enter its `skills` directory. In either case, verify that `project-cleanup/SKILL.md` is present.
+Alternatively, download **project-cleanup-v1.0.0.zip** from [Releases](https://github.com/JasonSean/codex-project-cleanup-skill/releases/tag/v1.0.0), extract into a new empty directory and open a terminal there. For GitHub’s automatic source archive, enter its `skills` directory. In either case, verify that `project-cleanup/SKILL.md` is present.
 
 For a user-wide installation, run the following in that directory. For a project-only installation, first set `skill_base` to the absolute path of the target repository’s `.agents/skills` directory in the first line. The final directory must be new.
 
