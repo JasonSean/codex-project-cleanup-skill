@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目安全清理助手 · Project Cleanup"
+  short_description: "识别项目技术栈、统计磁盘占用，确认后清理缓存并验证项目完整性"
+  default_prompt: "用 $project-cleanup 扫描当前项目的磁盘占用和缓存。"
